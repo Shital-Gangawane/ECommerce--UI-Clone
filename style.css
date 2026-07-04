@@ -275,9 +275,9 @@ body {
 .container-nav {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    padding-left: 15px;
-    margin: -10px;
+    justify-content: center;
+    padding: 0;
+    margin: 0 auto;
 }
 
 .container-nav ul {
@@ -285,21 +285,27 @@ body {
     margin: 0;
     display: flex;
     align-items: center;
+    justify-content: center;
+    gap: 16px;
     height: 100%;
     font-size: 1rem;
     color: white;
     list-style: none;
+}
 
+.container-nav ul li {
+    display: flex;
+    align-items: center;
 }
 
 .container-nav ul li a {
     color: white;
     text-decoration: none;
-    padding: 0px 8px;
+    padding: 0 8px;
     font-size: 0.85rem;
     font-weight: 500;
-
 }
+
 
 /*.nav-right-image-shopease-prime{
     min-width: 300px;
