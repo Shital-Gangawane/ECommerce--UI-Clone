@@ -1,33 +1,47 @@
 let slideBtnLeft = document.getElementById("slide-btn-left")
+let slideBtnLeft = document.getElementById("slide-btn-left")
 let slideBtnRight = document.getElementById("slide-btn-right")
 let imgItem = document.querySelectorAll(".image-item")
-
-
 
 let startslider = 0
 let endslider = (imgItem.length - 1) * 100 //700
 
-slideBtnLeft.addEventListener("click",()=>{
-    if(startslider < 0){
-
-        startslider = startslider + 100;
-       }
-        imgItem.forEach(element =>{
-            element.style.transform =  `translateX(${startslider}%)`;
-        })
-    
-    
-})
-slideBtnRight.addEventListener("click",()=>{
-  if(startslider >= -endslider+100){
-    startslider =startslider - 100;
-   }
-    imgItem.forEach(element =>{
-        element.style.transform = `translateX(${startslider}%)`;
-
+function updateSlider() {
+    imgItem.forEach(element => {
+        element.style.transform = `translateX(${startslider}%)`
     })
+}
 
-})
+function moveLeft() {
+    if (startslider < 0) {
+        startslider += 100
+    } else {
+        startslider = -endslider
+    }
+    updateSlider()
+}
+
+function moveRight() {
+    if (startslider > -endslider) {
+        startslider -= 100
+    } else {
+        startslider = 0
+    }
+    updateSlider()
+}
+
+slideBtnLeft.addEventListener("click", moveLeft)
+slideBtnRight.addEventListener("click", moveRight)
+
+let autoScrollInterval = setInterval(moveRight, 4000)
+
+const imageContainer = document.querySelector('.image-container')
+if (imageContainer) {
+    imageContainer.addEventListener('mouseenter', () => clearInterval(autoScrollInterval))
+    imageContainer.addEventListener('mouseleave', () => {
+        autoScrollInterval = setInterval(moveRight, 4000)
+    })
+}
 
 
 /***** sidebar navigation  */

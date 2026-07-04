@@ -275,9 +275,9 @@ body {
 .container-nav {
     display: flex;
     align-items: center;
-    justify-content: center;
-    padding: 0;
-    margin: 0 auto;
+    justify-content: flex-start;
+    padding: 0 15px;
+    margin: 0;
 }
 
 .container-nav ul {
@@ -285,8 +285,8 @@ body {
     margin: 0;
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 16px;
+    justify-content: flex-start;
+    gap: 18px;
     height: 100%;
     font-size: 1rem;
     color: white;
@@ -345,8 +345,7 @@ body {
 
 .image-container {
     position: relative;
-    width: 100;
-
+    width: 100%;
 }
 
 .image-list {
