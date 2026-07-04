@@ -1,0 +1,15 @@
+/*  https://m.media-amazon.com/images/G/31/gno/sprites/new-nav-sprite-global-2x_blueheaven-account._CB658093875_.png
+
+*/
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+
+}
+.header{
+    background-color: rgb(19, 25, 33);
+    height: 60px;
+}

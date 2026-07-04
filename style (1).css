@@ -1,0 +1,96 @@
+/******************************navigation*******************************************/
+.nav {
+    height: 40px;
+    background-color: rgb(35, 47, 61);
+    margin: 0;
+    padding: 0.1px;
+}
+
+.container-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 15px;
+}
+
+.container-nav ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-size: 1rem;
+    color: white;
+    list-style: none;
+
+}
+
+.container-nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 0px 5px;
+
+}
+
+/*.nav-right-image-amazone-prime{
+    min-width: 300px;
+    height: 300;
+    max-width: 500px;
+}
+.nav-right-image-amazone-prime img{
+    width: 100%;
+    height: 100%;
+    
+}*/
+.prime-image {
+    background-color: white;
+    height: 350px;
+    width: 350px;
+    position: absolute;
+    z-index: 1;
+    display: none;
+    color: black;
+    margin-left: -10px;
+    transition: display 1s;
+    padding: 10px;
+}
+
+.prime-image-hover:hover .prime-image {
+    transition: display 1s;
+    display: block;
+}
+
+.prime-image img {
+    width: 100%;
+    height: 100%;
+}
+
+/*--image Slider--*/
+.image-container {
+    position: relative;
+
+}
+
+.image-list {
+    display: flex;
+
+}
+
+.image-item {
+    min-width: 100%;
+
+}
+
+.image-item img {
+    width: 100%;
+    height: 100%;
+
+}
+
+.image-btn-container {
+    position: absolute;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
