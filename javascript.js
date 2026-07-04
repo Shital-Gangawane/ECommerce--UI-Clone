@@ -1,5 +1,4 @@
 let slideBtnLeft = document.getElementById("slide-btn-left")
-let slideBtnLeft = document.getElementById("slide-btn-left")
 let slideBtnRight = document.getElementById("slide-btn-right")
 let imgItem = document.querySelectorAll(".image-item")
 
@@ -30,8 +29,10 @@ function moveRight() {
     updateSlider()
 }
 
-slideBtnLeft.addEventListener("click", moveLeft)
-slideBtnRight.addEventListener("click", moveRight)
+if (slideBtnLeft && slideBtnRight) {
+    slideBtnLeft.addEventListener("click", moveLeft)
+    slideBtnRight.addEventListener("click", moveRight)
+}
 
 let autoScrollInterval = setInterval(moveRight, 4000)
 
@@ -49,17 +50,17 @@ const sidebarNavigationEl = document.getElementById("sidebar-container-navigatio
 const sidebarOpenNavigationEl = document.getElementById("open-nav-sidebar")
 const sidebarCloseNavigationEl = document.getElementById("sidebar-navigation-close")
 
+if (sidebarNavigationEl && sidebarOpenNavigationEl) {
+    sidebarOpenNavigationEl.addEventListener("click", () => {
+        sidebarNavigationEl.classList.toggle("slidebar-show")
+    })
+}
 
-//  console.log(sidebarNavigationEl)
-
-sidebarOpenNavigationEl.addEventListener("click", () => {
-    sidebarNavigationEl.classList.toggle("slidebar-show")
-})
-sidebarCloseNavigationEl.addEventListener("click", () => {
-    sidebarNavigationEl.classList.toggle("slidebar-show")
-})
-
-
+if (sidebarNavigationEl && sidebarCloseNavigationEl) {
+    sidebarCloseNavigationEl.addEventListener("click", () => {
+        sidebarNavigationEl.classList.toggle("slidebar-show")
+    })
+}
 
 
 //Today’s Deals
@@ -67,8 +68,9 @@ sidebarCloseNavigationEl.addEventListener("click", () => {
 const leftbtn = document.querySelector("l-btn");
 const rightbtn = document.querySelector("r-btn");
 
-rightbtn.addEventListener('click',function(event){
-    console.log('do0ne');
-    const conent = document.querySelector('.product-slide');
-    
-})
+if (rightbtn) {
+    rightbtn.addEventListener('click', function (event) {
+        console.log('do0ne');
+        const conent = document.querySelector('.product-slide');
+    })
+}
