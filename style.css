@@ -847,11 +847,18 @@ footer ul {
 footer .middle {
     background: #232f3e;
     display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 24px;
+    text-align: left;
+}
+
+footer .middle .center {
+    display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 24px;
-    padding: 40px 24px;
-    text-align: left;
+    width: 100%;
 }
 
 footer .middle h3 {
@@ -880,6 +887,8 @@ footer .middle ul {
     flex-direction: column;
     align-items: flex-start;
     text-align: left;
+    margin: 0;
+    padding: 0;
 }
 
 footer .middle a {
@@ -889,38 +898,73 @@ footer .middle a {
     padding: 5px 0;
 }
 
-footer ul.copy {
+footer .copy {
+    width: 100%;
+    border-top: 1px solid #3a4553;
+    padding: 18px 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+footer .copy-links {
     display: flex;
     flex-wrap: wrap;
-    justify-content: flex-start;
-    gap: 18px;
-    width: 100%;
-    margin-top: 24px;
+    justify-content: center;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
     padding: 0;
 }
 
-footer ul.copy li {
-    display: inline-block;
-    margin-right: 20px;
+footer .copy-links li {
+    margin: 0;
+}
+
+footer .copy-links a,
+footer .copy-note {
     color: #999;
     font-size: 11px;
+    text-align: center;
+}
+
+footer .copy-note {
+    margin: 0;
 }
 
 footer .middle .copy {
     border-top: 1px solid #3a4553;
-    padding: 30px 20px 20px 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
 }
 
-footer .middle .copy a {
-    padding: 10px 30px 10px 10px;
+footer .middle .copy li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+footer .middle .copy li:first-child {
+    display: none;
+}
+
+footer .middle .copy a.select {
+    padding: 8px 16px;
     color: #ccc;
     border: 1px solid #848688;
-    border-radius: 3px;
+    border-radius: 2px;
+    font-size: 12px;
+    display: inline-block;
 }
 
-footer .middle .copy a:hover {
-    text-decoration: none;
-    border-color: #8D9096;
+footer .middle .copy a.select:hover {
+    border-color: #999;
 }
 
 footer .middle .fa-globe {
@@ -939,35 +983,37 @@ footer .middle .flag-icon-us {
     background-position: 0 2px;
 }
 
-footer .bottom {
+.bottom {
     background: #131a22;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 24px;
     padding: 30px 24px;
-    text-align: left;
+    width: 100%;
 }
 
-footer .bottom ul {
-    margin: 0;
-    width: min(220px, 100%);
+.bottom-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(160px, 1fr));
+    grid-auto-rows: auto;
+    gap: 26px 32px;
+    width: 100%;
 }
 
-footer .bottom li {
-    margin-bottom: 16px;
-}
-
-footer .bottom a {
+.bottom-card a {
     color: #ddd;
-    font-size: 11px;
-    line-height: 11px;
+    font-size: 13px;
+    line-height: 1.5;
+    display: block;
 }
 
-footer .bottom a span {
+.bottom-card a span {
     color: #999;
-    font-size: 10px;
+    font-size: 11px;
+    line-height: 1.4;
 }
+
+.bottom-card {
+    min-width: 0;
+}
+
 
 
 
