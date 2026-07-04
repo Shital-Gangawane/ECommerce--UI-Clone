@@ -325,7 +325,9 @@ body {
 .container-nav ul li a {
     color: white;
     text-decoration: none;
-    padding: 0px 5px;
+    padding: 0px 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
 
 }
 
@@ -1095,6 +1097,7 @@ footer .bottom a span {
 
     .container-nav ul li a {
         font-size: 0.9rem;
+        font-weight: 500;
     }
 
     /* Hero Section */
