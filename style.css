@@ -967,6 +967,48 @@ footer .middle .copy a.select:hover {
     border-color: #999;
 }
 
+.language-dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #37475a;
+    border: 1px solid #848688;
+    border-radius: 2px;
+    min-width: 140px;
+    margin-top: 4px;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.language-dropdown:hover .dropdown-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.dropdown-item {
+    padding: 10px 16px;
+    color: #ccc;
+    text-decoration: none;
+    font-size: 12px;
+    display: block;
+    border: none;
+}
+
+.dropdown-item:hover {
+    background: #485769;
+    color: #fff;
+}
+
+footer .middle .copy a.select:hover {
+    border-color: #999;
+}
+
 footer .middle .fa-globe {
     margin-right: 5px;
 }
