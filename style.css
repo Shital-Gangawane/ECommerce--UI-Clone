@@ -41,11 +41,11 @@ body {
 
 /**logo**/
 .logo-container {
-    height: 40px;
-    min-width: 160px;
+    height: 36px;
+    min-width: 140px;
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 4px;
 }
 
 .logo {
@@ -57,9 +57,9 @@ body {
 
 .logo-text {
     color: white;
-    font-size: 1rem;
+    font-size: 0.95rem;
     font-weight: 700;
-    letter-spacing: 0.4px;
+    letter-spacing: 0.35px;
 }
 
 .dotin {
@@ -124,10 +124,10 @@ body {
 
 .search-container {
 
-    margin-left: 20px;
-    width: 540px;
+    margin-left: 18px;
+    width: 520px;
     display: flex;
-    height: 36px;
+    height: 34px;
     justify-content: space-between;
     border-radius: 3px;
     overflow: hidden;
@@ -156,12 +156,12 @@ body {
 }
 
 .search-icon {
-    width: 40px;
+    width: 34px;
     background-color: rgb(235, 160, 94);
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 1.2rem;
+    font-size: 1.1rem;
     color: black;
 }
 
@@ -198,73 +198,73 @@ body {
 /*  login-container*/
 
 .login-container {
-    height: 36px;
-    width: 130px;
+    height: 34px;
+    width: 120px;
     align-items: center;
-    font-size: 0.75rem;
-    padding-left: 8px;
+    font-size: 0.72rem;
+    padding-left: 6px;
     margin: 0;
 }
 
 .hello-login {
     align-items: center;
-    font-size: 0.75rem;
-    padding-left: 8px;
+    font-size: 0.72rem;
+    padding-left: 6px;
     margin: 0;
     margin-top: 2px;
 }
 
 .account {
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
 }
 
 .return-order-container {
-    height: 36px;
-    width: 88px;
-    font-size: 0.75rem;
-    margin-left: 6px;
+    height: 34px;
+    width: 78px;
+    font-size: 0.72rem;
+    margin-left: 4px;
     margin: 0;
 }
 
 .return {
     align-items: center;
-    font-size: 0.75rem;
-    padding-left: 8px;
+    font-size: 0.72rem;
+    padding-left: 6px;
     margin: 0;
     margin-top: 2px;
 }
 
 .order {
     font-weight: 700;
-    font-size: 0.85rem;
+    font-size: 0.82rem;
 }
 
 /* cart-container */
 
 
 .cart-container {
-    width: 88px;
-    height: 36px;
-    margin-top: 4px;
-    margin-bottom: 4px;
+    width: 66px;
+    height: 34px;
+    margin-top: 2px;
+    margin-bottom: 2px;
 }
 
 .cart-container p {
-    width: 88px;
-    font-size: 0.9rem;
+    width: 66px;
+    font-size: 0.78rem;
     display: inline;
     text-align: center;
     margin: 0;
 }
 
 .cart-container i {
-    font-size: 1.4rem;
+    font-size: 1.1rem;
 }
 
 .cart {
     font-weight: 700;
-    font-size: 0.95rem;
+    font-size: 0.84rem;
 }
 
 /******************************navigation*******************************************/
