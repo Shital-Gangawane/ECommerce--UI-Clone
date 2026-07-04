@@ -402,7 +402,7 @@ body {
 
 .slider-btn {
     border: 1px solid transparent;
-    padding: 92px 20px;
+    padding: 40px 12px;
     font-size: 50px;
     font-weight: 300;
     background-color: transparent;
@@ -508,7 +508,7 @@ body {
 
 .main {
     position: relative;
-    top: -360px;
+    top: -300px;
 }
 
 .card-product-container {
